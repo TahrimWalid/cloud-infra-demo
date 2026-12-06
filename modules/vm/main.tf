@@ -85,7 +85,7 @@ resource "terraform_data" "vm" {
     os           = var.os
     size         = var.size
     encrypt_disk = var.encrypt_disk
-    public_ip    = false
+    public_ip    = true
     tags         = local.tags
   }
 }

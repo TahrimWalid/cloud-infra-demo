@@ -1,0 +1,16 @@
+{
+  "module": {
+    "vm_ritm0000003": {
+      "source": "../modules/vm",
+      "request": "RITM0000003",
+      "environment": "Test",
+      "os": "ubuntu",
+      "size": "Small",
+      "data_class": "Internal",
+      "owner": "emma.employee",
+      "cost_center": "CC-1001",
+      "encrypt_disk": true,
+      "expires_on": "2026-12-31"
+    }
+  }
+}
